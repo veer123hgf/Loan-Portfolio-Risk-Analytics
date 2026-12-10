@@ -1,0 +1,14 @@
+# Loan Portfolio Risk Analytics
+# Original notebook: Python 3.13.5
+
+# Data processing and analysis
+pandas
+numpy
+
+# PostgreSQL connectivity
+SQLAlchemy
+psycopg2-binary
+
+# Jupyter notebook environment
+notebook
+ipykernel
